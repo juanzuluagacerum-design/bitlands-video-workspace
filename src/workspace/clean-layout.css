@@ -1,0 +1,96 @@
+/* The project header replaces the global topbar on workspace routes only. */
+.workspace-shell {
+  height: 100dvh;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.workspace-shell > main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.workspace-shell .storage-alert { flex-shrink: 0; }
+
+.workspace-shell .workspace-v2 {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.workspace-shell .workspace-fixed-header {
+  border-width: 0 0 1px;
+  border-radius: 0;
+  box-shadow: 0 3px 12px #25354d03;
+}
+
+.workspace-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.workspace-title-group h1 { min-width: 0; }
+.workspace-menu-button { flex-shrink: 0; }
+
+.workspace-heading-options {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px 15px;
+}
+
+.workspace-heading-options .status { margin-top: 0; }
+.workspace-heading-options .demo-role { white-space: nowrap; }
+
+.workspace-shell .workspace-body { margin: 20px 28px 22px; }
+
+@media (min-width: 1700px) {
+  .workspace-shell .fixed-project-heading { padding-inline: 36px; }
+  .workspace-shell .workspace-order-row { padding-inline: 36px; }
+  .workspace-shell .workspace-order-feedback { padding-inline: 36px; }
+  .workspace-shell .workspace-body { margin: 21px 36px 27px; }
+}
+
+@media (max-width: 1250px) {
+  .workspace-shell .workspace-body { margin: 17px 21px 20px; }
+  .workspace-heading-options { gap: 8px 10px; }
+}
+
+@media (max-width: 1050px) {
+  .workspace-shell .workspace-body { margin: 14px 17px 17px; }
+  .workspace-heading-options { flex-direction: column; align-items: flex-end; }
+}
+
+@media (max-width: 840px) {
+  .workspace-shell .workspace-body { margin: 13px 14px 15px; }
+  .workspace-heading-options { width: 100%; flex-direction: row; justify-content: space-between; }
+}
+
+@media (max-width: 760px) {
+  .workspace-shell .fixed-project-heading { flex-direction: column; align-items: stretch; }
+  .workspace-shell .workspace-body { margin: 13px 16px 16px; }
+}
+
+@media (max-width: 650px) {
+  .workspace-shell .workspace-body { margin: 12px; }
+  .workspace-title-group { gap: 8px; }
+  .workspace-menu-button { padding: 4px 3px; margin-left: -3px; }
+  .workspace-heading-options { gap: 6px 10px; }
+  .workspace-heading-options .demo-role { font-size: 8px; }
+}
+
+@media (max-width: 370px) {
+  .workspace-shell .workspace-body { margin: 10px; }
+  .workspace-heading-options .demo-role { font-size: 0; }
+}

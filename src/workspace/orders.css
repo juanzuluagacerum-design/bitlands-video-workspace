@@ -1,0 +1,57 @@
+.workspace-order-row { flex-wrap: wrap; }
+.workspace-order-row .order-controls { margin-left: auto; flex-wrap: wrap; }
+.place-order-actions { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.place-order-actions .place-order-button { padding: 12px 16px; font-size: 11px; white-space: nowrap; }
+.place-order-actions .text-button, .place-order-actions small { font-size: 9px; }
+.place-order-actions small { color: #8b95a9; }
+.video-balance-bar { display: flex; justify-content: space-between; align-items: center; gap: 16px 28px; padding: 12px 25px; border-top: 1px solid #edf0f5; background: #fbfcfe; }
+.pending-video-total { display: flex; align-items: center; gap: 22px; min-width: 0; }
+.pending-video-total span { font-size: 11px; font-weight: 700; color: #293650; }
+.pending-video-total small { display: block; color: #929db0; font-size: 9px; margin-top: 3px; }
+.pending-video-total strong { font-size: 27px; color: #bd7c45; line-height: 1.2; overflow-wrap: anywhere; min-width: 0; }
+.last-order-breakdown { display: flex; align-items: center; gap: 15px; min-width: 0; }
+.last-order-breakdown > div { min-width: 0; text-align: center; }
+.last-order-breakdown span { display: block; color: #8b95a9; font-size: 9px; }
+.last-order-breakdown .last-order-label { color: #64718a; margin-right: 6px; }
+.last-order-breakdown strong { display: block; font-size: 15px; margin-top: 3px; color: #293650; overflow-wrap: anywhere; }
+.last-order-breakdown > b { color: #a6b1c1; font-weight: 500; }
+.no-orders { font-size: 10px; color: #8b95a9; margin: 0; }
+.order-submit-error { font-size: 11px; padding: 8px 25px; margin: 0; }
+.delivery-accounting { display: block; font-size: 10px; color: #73855d; margin: 9px 0 0; }
+.sample-video-note { display: flex; align-items: center; gap: 7px; padding: 9px 11px; margin: 12px 0; background: #f3f5fa; border-radius: 6px; color: #73819c; font-size: 10px; }
+.sample-video-note svg { flex-shrink: 0; }
+.archive-counts { border: 1px solid #e6d4c3; border-radius: 10px; background: #fffcf8; padding: 15px; margin: 16px 0; }
+.archive-counts h3 { font-size: 13px; margin: 0 0 6px; }
+.archive-counts p { font-size: 11px; color: #7f8ba1; }
+.archive-counts label { display: grid; grid-template-columns: minmax(0, 1fr) 90px; align-items: center; gap: 10px; margin: 12px 0; font-size: 11px; }
+.archive-counts label span { overflow-wrap: anywhere; }
+.archive-counts input { min-width: 0; width: 100%; padding: 7px; border: 1px solid #d9dfeb; border-radius: 6px; }
+.archive-count-actions { display: flex; gap: 12px; margin-top: 12px; }
+.archive-count-actions .button { font-size: 11px; padding: 9px 12px; }
+@media (min-width: 1700px) { .video-balance-bar { padding-inline: 36px; } }
+@media (max-width: 1250px) {
+  .video-balance-bar { padding-inline: 20px; }
+  .last-order-breakdown { gap: 10px; }
+  .last-order-breakdown .last-order-label { margin-right: 0; }
+}
+@media (max-width: 1050px) {
+  .workspace-order-row .order-controls { width: 100%; justify-content: space-between; }
+  .video-balance-bar { flex-wrap: wrap; gap: 10px; }
+  .last-order-breakdown { margin-left: auto; }
+}
+@media (max-width: 650px) {
+  .workspace-order-row .order-controls { gap: 8px; align-items: center; }
+  .workspace-order-row .toolbar-total { flex: 1; min-width: 0; padding-left: 10px; }
+  .place-order-actions .place-order-button { font-size: 10px; padding: 10px; }
+  .place-order-button svg { display: none; }
+  .place-order-actions small { max-width: 85px; text-align: center; }
+  .video-balance-bar { padding: 9px 16px; }
+  .pending-video-total { width: 100%; justify-content: space-between; }
+  .pending-video-total small { display: none; }
+  .pending-video-total strong { font-size: 23px; }
+  .last-order-breakdown { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 5px 8px; }
+  .last-order-breakdown .last-order-label { flex-basis: 100%; text-align: left; }
+  .last-order-breakdown strong { font-size: 13px; }
+  .last-order-breakdown span { font-size: 8px; }
+  .order-submit-error { padding-inline: 16px; }
+}
